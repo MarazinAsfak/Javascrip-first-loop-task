@@ -148,26 +148,33 @@
         console.log("=============== task-8 ================");
 
         // Electricity Bill Calculation
+    
         let unitesBill;
+        
         for(let u=1; u<=10; u++){
 
-            let units= math.floor(math.random()*150);
+            let units=Math.floor(Math.random()*91);
+            unitesBill=0;
 
             if(units <=0){
              console.log('invalid Usage..!')
 
-            }else{
+            }
+            else{
                  if(units >=1 && units <=30){
                 unitesBill = units * 10;
             }
-            else if(units >= 31 && units <=60){
-                 unitesBill = units * 10 + 5;
+            else if(units >= 31 && units <60){
+                 unitesBill = units * 15;
             }
             else if(units >=60){
-                 unitesBill = units * 10 + 5;
+                 unitesBill = units * 20;
             }
-        
             }
+            console.log("============ details about Water bill ============");
+            console.log(`User : ${u}`);
+            console.log(`Water Usage : ${units}`);
+            console.log(`Bill of Usage : ${unitesBill}/-`);
         }
 
 
